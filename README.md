@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://thato-khonkhe-portfolio.onrender.com"><img src="https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/thato-siyabonga-khonkheb07a12226"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/thato-khonkheb07a12226"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:Siyaballack1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://pocketrand.onrender.com"><img src="https://img.shields.io/badge/Live%20App-PocketRand-2E9EF7?style=for-the-badge&logo=render&logoColor=white" alt="PocketRand live" /></a>
 </p>
